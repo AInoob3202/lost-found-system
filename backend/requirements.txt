@@ -1,0 +1,9 @@
+
+flask
+flask-cors
+pymysql
+flask-jwt-extended
+werkzeug
+scikit-learn
+jieba
+
